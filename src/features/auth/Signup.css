@@ -124,6 +124,11 @@
   gap: 12px;
   color: #ffffff;
 }
+.login-brand-mark {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
 /* Ensure links inside remain clickable */
 .login-brand-flat, .back-home-link {
   pointer-events: auto;
@@ -135,7 +140,8 @@
 
 .brand-name-top {
   font-size: 20px;
-  font-weight: var(--weight-bold);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.5px;
 }

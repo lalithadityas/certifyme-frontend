@@ -1,5 +1,5 @@
 import "./Login.css";
-import { BadgeCheck, Eye, EyeOff, Shield, Mail, Lock } from "lucide-react";
+import { Eye, EyeOff, Shield, Mail, Lock } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../context";
@@ -148,7 +148,7 @@ function Login() {
     <div className="login-wrapper">
       <div className="login-top-bar">
         <div className="login-brand-flat">
-          <BadgeCheck size={24} color="white" />
+          <img className="login-brand-mark" src="/CertifyMeFaviconFinal.png" alt="" />
           <div className="brand-text-stack">
             <span className="brand-name-top">CertifyMe</span>
             <span className="brand-tag-top">Track. Manage. Renew.</span>
