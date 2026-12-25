@@ -214,7 +214,7 @@ function PublicLayout() {
         <div className="new-header-inner">
 
           <div className="new-logo">
-            <BadgeCheck size={22} />
+            <img className="new-logo-mark" src="/CertifyMeFaviconFinal.png" alt="" />
             <span>CertifyMe</span>
           </div>
 
